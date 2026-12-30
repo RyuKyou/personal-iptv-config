@@ -2,7 +2,7 @@
 #EXTINF:-1,CCTV-1 (720p)
 http://74.91.26.218:82/live/cctv1hd.m3u8
 #EXTINF:-1,CCTV-1 综合
-http://198.204.228.26/live/cctv15hd.m3u8
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv14hd
 #EXTINF:-1,CCTV-10 (720p)
 http://74.91.26.218:82/live/cctv10hd.m3u8
 #EXTINF:-1,CCTV-11 (720p)
@@ -40,13 +40,15 @@ https://d1flvb4iqlercm.cloudfront.net/live/live_1080p_2nd.m3u8
 #EXTINF:-1,TVB News
 http://r.jdshipin.com/CkuBd
 #EXTINF:-1,TVB Plus
-http://r.jdshipin.com/ndGgS
+http://php.jdshipin.com/TVOD/iptv.php?id=j2
 #EXTINF:-1,TVB Plus # Tier:B Score:7
 http://r.jdshipin.com/Nr5jq
 #EXTINF:-1,TVBS-Asia
 http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
 #EXTINF:-1,TVBS亚洲
 http://38.64.72.148/hls/modn/list/4005/chunklist1.m3u8
+#EXTINF:-1,TVBS亞洲
+http://38.64.72.148:80/hls/modn/list/4005/chunklist1.m3u8
 #EXTINF:-1,TVBS新闻台
 http://61.221.215.25:8800/hls/9/index.m3u8
 #EXTINF:-1,TVB娱乐新闻台
@@ -57,12 +59,12 @@ http://cdn9.163189.xyz/smt1.1.php?id=pearl_twn
 http://r.jdshipin.com/Voac4
 #EXTINF:-1,TVB翡翠台 1080P
 http://php.jdshipin.com:8880/TVOD/iptv.php?id=fct3
+#EXTINF:-1,「中」凤凰传奇-御龙归字谣
+http://antiserver.kuwo.cn/anti.s?rid=MUSIC_1164118&response=res&format=mp4&type=convert_url
+#EXTINF:-1,「中」凤凰传奇-温柔姑娘
+http://antiserver.kuwo.cn/anti.s?rid=MUSIC_6401404&response=res&format=mp4&type=convert_url
 #EXTINF:-1,三沙卫视
 http://107.150.60.122/live/ssws.m3u8
-#EXTINF:-1,上海卫视
-http://222.169.85.8:9901/tsfile/live/0018_1.m3u8
-#EXTINF:-1,上虞文化影视
-http://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8
 #EXTINF:-1,东南卫视
 http://live.zohi.tv/video/s10001-fztv-3/index.m3u8
 #EXTINF:-1,东方卫视
@@ -73,7 +75,7 @@ http://bp-resource-dfl.bestv.cn/148/3/video.m3u8
 http://38.64.72.148:80/hls/modn/list/2015/chunklist0.m3u8
 #EXTINF:-1,东森财经新闻
 https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV03.m3u8
-#EXTINF:-1,东森超视
+#EXTINF:-1,东森超视34.5
 http://38.64.72.148:80/hls/modn/list/2013/chunklist1.m3u8
 #EXTINF:-1,东阳影视生活
 http://l.cztvcloud.com/channels/lantian/SXdongyang1/720p.m3u8
@@ -82,7 +84,7 @@ http://124.152.34.102:8030/wCMq71/wCMq71_0.m3u8
 #EXTINF:-1,二胖影视
 https://www.goodiptv.club/douyu/10064260
 #EXTINF:-1,云南卫视
-http://192.151.150.154/live/ynwshd.m3u8
+http://p2.ioioz.com/xgplayer.php?id=https://hwapi.yntv.net/ew265l/z1z6s5.m3u8
 #EXTINF:-1,亚洲武侠
 http://php.jdshipin.com/TVOD/iptv.php?id=yzwx
 #EXTINF:-1,人间卫视
@@ -108,13 +110,13 @@ http://php.jdshipin.com/TVOD/iptv.php?id=fhzx
 #EXTINF:-1,凤凰香港
 http://43.152.224.209/qctv.fengshows.cn/live/0701phk72.flv
 #EXTINF:-1,凤凰香港 # Tier:B Score:7
-http://r.jdshipin.com/NfC0f
+http://r.jdshipin.com/yDoTN
 #EXTINF:-1,凤凰香港台
 http://php.jdshipin.com/TVOD/iptv.php?id=fhhk
 #EXTINF:-1,刘德华电影
 https://live.metshop.top/huya/11342424
 #EXTINF:-1,北京卫视
-http://38.75.136.137:98/gslb/dsdqbv/bjwshd.m3u8?auth=test20251009
+http://107.150.60.122/live/bjwshd.m3u8
 #EXTINF:-1,华语影视
 http://www.goodiptv.club/douyu/3928
 #EXTINF:-1,南宁影视娱乐
@@ -124,7 +126,7 @@ http://e2.woc.iiiya.cn:28888/rtp/239.61.2.11:8060
 #EXTINF:-1,古装武侠
 http://www.goodiptv.club/douyu/2793084
 #EXTINF:-1,吉林卫视
-http://107.150.60.122/live/jlwshd.m3u8
+http://38.75.136.137:98/gslb/dsdqpub/jlwshd.m3u8?auth=testpub
 #EXTINF:-1,周星驰电影
 https://live.metshop.top/huya/11342412
 #EXTINF:-1,周星驰的直播间
@@ -138,11 +140,11 @@ https://www.goodiptv.club/douyu/8896723
 #EXTINF:-1,四叶草影视
 https://www.goodiptv.club/douyu/9446117
 #EXTINF:-1,四川卫视
-http://107.150.60.122/live/scwshd.m3u8
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=scwshd
 #EXTINF:-1,固镇影视频道
 http://www.guzhenm.com:7004/hls/hd-live.m3u8
 #EXTINF:-1,大湾区卫视
-http://198.204.228.26/live/nfws.m3u8
+http://107.150.60.122/live/nfws.m3u8
 #EXTINF:-1,大立电视台
 http://www.dalitv.com.tw:4568/live/dali/index.m3u8
 #EXTINF:-1,大米饭影视
@@ -160,13 +162,11 @@ http://119.39.9.8:9901/tsfile/live/0118_1.m3u8
 #EXTINF:-1,广东卫视
 https://txmov2.a.kwimgs.com/upic/2023/01/26/09/BMjAyMzAxMjYwOTE3NDVfNzM5MzQzNzIyXzk0NjI1OTUwNTA3XzBfMw==_b_B81ddda927d33445d544befd008e60109.mp4
 #EXTINF:-1,广西卫视
-http://198.204.228.26/live/gxwshd.m3u8
+http://107.150.60.122/live/gxwshd.m3u8
 #EXTINF:-1,延边卫视
 http://120.76.248.139/live/bfgd/4200000117.m3u8
 #EXTINF:-1,影视梗大叔
 https://www.goodiptv.club/douyu/9480648
-#EXTINF:-1,影视英雄汇
-https://www.goodiptv.club/douyu/10240495
 #EXTINF:-1,影视集装箱
 https://www.goodiptv.club/douyu/8651489
 #EXTINF:-1,微笑影视解说
@@ -199,30 +199,30 @@ http://112.27.5.218:9901/tsfile/live/faacts/0138_1.m3u8?key=txiptv&playlive=1&au
 http://120.76.248.139/live/bfgd/4200000108.m3u8
 #EXTINF:-1,河北卫视 # Tier:A Score:10
 http://event.pull.hebtv.com/jishi/weishi_tingyun.m3u8
-#EXTINF:-1,浙江卫视
+#EXTINF:-1,河北影视
+http://121.19.134.246:808/hls/22/index.m3u8
+#EXTINF:-1,浙江卫视 # Tier:A Score:10
 http://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
 #EXTINF:-1,浙江教科影视
-https://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8
+http://ali-m-l.cztv.com/channels/lantian/channel04/1080p.m3u8
 #EXTINF:-1,海南卫视
 http://120.76.248.139/live/bfgd/4200000473.m3u8
 #EXTINF:-1,海峡卫视
 http://8.138.7.223/tv/hxws.m3u8
-#EXTINF:-1,海峡卫视 # Tier:B Score:7
-http://r.jdshipin.com/WtYt3
 #EXTINF:-1,深圳卫视
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=szwshd
+http://gmxw.7766.org:808/hls/45/index.m3u8
 #EXTINF:-1,港台电视31
 https://cdn5.163189.xyz/live/rthk31/stream.m3u8
 #EXTINF:-1,港台电视32
 https://cdn5.163189.xyz/live/rthk32/stream.m3u8
 #EXTINF:-1,湖北卫视
-http://107.150.60.122/live/hbwshd.m3u8
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hbwshd
 #EXTINF:-1,湖南卫视
 http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
 #EXTINF:-1,湖南卫视4K # Tier:C Score:4
 http://8.138.7.223/tv/api.php?id=hnws4k
 #EXTINF:-1,湖南电视剧
-http://phoneqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9mZiZjZG5leF9pZD1xcV9waG9uZV9saXZlJmVzPTE3OTg1OTk2NjEmdXVpZD04NDk2Y2MwNDg5MWE0YzZkOTBiOGQxYzdiZTI5ZjgwZSZzPWRmZDkyYWYwNjBhMmJiOTc0MDhmZmU5OWQxZWM3ODlmJnVpZD0mbmR2PWlvcy02LjUuMCZ2PTImYXM9MCZfY2FyQ29kZT0w/HNDSJMPP360.m3u8
+http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9mZiZjZG5leF9pZD1hbF9waG9uZTMmZXM9MTc5ODY4MjQ2MCZ1dWlkPWFkN2RmNjQ4NGUwMmM3ODViNThhOTc5YTA4ZjllZmFlLTZhMGUyNjM3JnM9MzVlN2Q5YTk4MTFjZTc4MGE2Mjg4ZGI4OGQ3MDg5ZDEmdWlkPSZuZHY9aW9zLTYuNS4wJnY9MiZhcz0wJl9jYXJDb2RlPTA,/HNDSJMPP360.m3u8
 #EXTINF:-1,澳门卫视
 http://php.jdshipin.com:8880/TVOD/iptv.php?id=as
 #EXTINF:-1,爱星影视
@@ -231,6 +231,8 @@ https://www.goodiptv.club/douyu/9476806
 https://live.metshop.top/huya/29982636
 #EXTINF:-1,狄仁杰电影
 https://live.metshop.top/huya/30080229
+#EXTINF:-1,玖月影视
+https://www.goodiptv.club/douyu/9339251
 #EXTINF:-1,环球旅游
 http://120.76.248.139/live/bfgd/4200000147.m3u8
 #EXTINF:-1,环球电视
@@ -258,7 +260,7 @@ https://live.metshop.top/douyu/6027991
 #EXTINF:-1,神探狄仁杰第二部
 https://live.metshop.top/douyu/12655359
 #EXTINF:-1,福建旅游
-https://live.264788.xyz/channel/fujianlvyou?streamid=fc58882de71ce4575b66002f2475226b&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+https://live.264788.xyz/channel/fujianlvyou?streamid=221239fcf3c7edb274f2f0760fe47f96&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
 #EXTINF:-1,缙云电视台
 http://l.cztvcloud.com:80/channels/lantian/SXjinyun1/720p.m3u8
 #EXTINF:-1,营山电视台
@@ -268,13 +270,13 @@ http://112.27.5.218:9901/tsfile/live/0111_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1,贝爷求生影视
 https://www.goodiptv.club/douyu/9661369
 #EXTINF:-1,贵州卫视
-http://204.12.221.218:8181/3m1080p/gzws.m3u8
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gzwshd
 #EXTINF:-1,辽宁卫视
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=lnwshd
+http://204.12.221.218:8181/3m1080p/lnws.m3u8
 #EXTINF:-1,辽宁影视剧
 http://120.76.248.139/live/bfgd/4200000070.m3u8
 #EXTINF:-1,重庆卫视
-http://p2.ioioz.com/videojs.php?id=https://sjlivecdn9.cbg.cn/202612300305/app_2/_definst_/ls_2.stream/chunklist.m3u8
+http://p2.ioioz.com/videojs.php?id=https://sjlivecdn9.cbg.cn/202612310205/app_2/_definst_/ls_2.stream/chunklist.m3u8
 #EXTINF:-1,野格影视
 https://www.goodiptv.club/douyu/9931766
 #EXTINF:-1,金庸武侠
@@ -286,7 +288,7 @@ https://live.metshop.top/huya/11342396
 #EXTINF:-1,长白山电视台
 http://stream8.jlntv.cn/cbstv/sd/live.m3u8?zjild
 #EXTINF:-1,陕西卫视
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=snwshd
+http://107.150.60.122/live/snwshd.m3u8
 #EXTINF:-1,青海卫视
 http://107.150.60.122/live/qhws.m3u8
 #EXTINF:-1,青田电视台
